@@ -194,10 +194,13 @@
       "axios": "$axios"
     },
     "@walletconnect/socket-transport": {
-      "ws": "^7.5.13"
+      "ws": "^7.5.14"
     },
     "@ethersproject/providers": {
-      "ws": "^8.22.0"
+      "ws": "^8.23.0"
+    },
+    "@ew-did-registry/credentials-interface": {
+      "ws": "^8.23.0"
     },
     "hardhat": {
       "undici": "^6.29.1",
